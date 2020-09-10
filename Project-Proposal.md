@@ -1,0 +1,1 @@
+Here is CS478 Team one project proposal. 
