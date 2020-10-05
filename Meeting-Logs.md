@@ -24,6 +24,7 @@ We worked on our team project proposal document for our team GitHub wiki.
 
 
 
+
 Meeting Date 
 Sep 19, 2020
 
@@ -42,6 +43,7 @@ Our team worked on and completed the project proposal presentation for class.
  
 -What do you plan to do next? 
 We plan on continuing to work on User Stories for our project.
+
 
 
 
