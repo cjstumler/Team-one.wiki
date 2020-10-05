@@ -10,13 +10,13 @@ Absent
 All team members were present for this meeting.
 
 Meeting Summary
-- What have you done?
+-What have you done?
 We discussed our team project proposal.
 
-- What are you working on?
+-What are you working on?
 We worked on our team project proposal document for our team GitHub wiki.
 
-- What do you plan to do next? 
+-What do you plan to do next? 
  We plan to begin working on our project presentation.
 
 
