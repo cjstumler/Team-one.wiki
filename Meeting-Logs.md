@@ -26,6 +26,8 @@ We worked on our team project proposal document for our team GitHub wiki.
 
    
 
+***
+
 
 
 
@@ -50,6 +52,8 @@ We plan on continuing to work on User Stories for our project.
 
 
 
+
+***
 
    
 
