@@ -1,5 +1,7 @@
 Meeting logs: 
 
+***
+
 Meeting Date
 Sep 10, 2020
 
@@ -41,13 +43,17 @@ Absent
 All team members were present for this meeting.
 
 Meeting Summary
+
 -What have you done? 
+
 We had discussed the team project proposal.
   
 -What are you working on? 
+
 Our team worked on and completed the project proposal presentation for class.
  
 -What do you plan to do next? 
+
 We plan on continuing to work on User Stories for our project.
 
 
@@ -68,6 +74,7 @@ Absent
 All team members were present for this meeting.
 
 Meeting Summary
+
 -What have you done?
 
 We have presented the project proposal presentation and discussed our user stories to our wiki page.
