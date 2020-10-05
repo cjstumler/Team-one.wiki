@@ -24,7 +24,7 @@ We worked on our team project proposal document for our team GitHub wiki.
  We plan to begin working on our project presentation.
 
 
-
+   
 
 
 
@@ -51,7 +51,7 @@ We plan on continuing to work on User Stories for our project.
 
 
 
-
+   
 
 
 Meeting Date 
@@ -65,10 +65,13 @@ All team members were present for this meeting.
 
 Meeting Summary
 -What have you done?
+
 We have presented the project proposal presentation and discussed our user stories to our wiki page.
 
 -What are you working on?
+
 We worked on creating our team project user stories and posting them on our GitHub wiki page.
 
 -What do you plan to do next?
+
 We plan to discuss and create the code design documents.
