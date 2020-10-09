@@ -86,3 +86,34 @@ We worked on creating our team project user stories and posting them on our GitH
 -What do you plan to do next?
 
 We plan to discuss and create the code design documents.
+
+
+
+
+***
+
+   
+
+
+Meeting Date 
+Oct 8, 2020
+
+Duration 
+2.5 Hours
+
+Absent
+All team members were present for this meeting.
+
+Meeting Summary
+
+-What have you done?
+
+We have completed the UML component and class diagrams and uploaded them to GitHub. 
+
+-What are you working on?
+
+We are working on planning our first coding phase for our project. 
+
+-What do you plan to do next?
+
+We plan to meet and begin building the code. 
