@@ -135,15 +135,15 @@ All team members were present for this meeting.
 
 Meeting Summary
 
-- What have you done?
+-What have you done?
 
 We have discussed our team phase I programming implementation ideas.
 
-- What are you working on?
+-What are you working on?
 
 Our team has worked on getting necessary information pulled together and creating resources for phase 1 implementation.
 
-- What do you plan to do next? 
+-What do you plan to do next? 
 
  We will begin working on coding the basic structure of the game.
 
